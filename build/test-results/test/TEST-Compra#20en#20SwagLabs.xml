@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Compra en SwagLabs" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-03-12T04:29:03.825Z" hostname="PCOHT2NC3WQ7K" time="14.703">
+  <properties/>
+  <testcase name="CA1 - Seleccionar un artículo y completar una compra" classname="Compra en SwagLabs" time="6.234"/>
+  <testcase name="CA2 - Validar precio y descripción de un artículo" classname="Compra en SwagLabs" time="3.646"/>
+  <testcase name="CA3 - Seleccionar múltiples artículos y completar una compra" classname="Compra en SwagLabs" time="4.823"/>
+  <system-out><![CDATA[
+@CA1
+Escenario: CA1 - Seleccionar un artículo y completar una compra                              ?[90m# src/test/resources/features/compra_swaglabs.feature:12?[0m
+  ?[32mDado ?[0m?[32mque el usuario ?[0m?[32m?[1m"standard_user"?[0m?[32m inicia sesión en SwagLabs?[0m                              ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.elUsuarioIniciaSecion(java.lang.String)?[0m
+  ?[32mCuando ?[0m?[32mel usuario agrega ?[0m?[32m?[1m"Sauce Labs Backpack"?[0m?[32m al carrito?[0m                                  ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.agregarArticuloAlCarrito(java.lang.String)?[0m
+  ?[32mY ?[0m?[32mel usuario navega al carrito de compras?[0m                                                  ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.navegarAlCarrito()?[0m
+  ?[32mY ?[0m?[32mel usuario completa el checkout con nombre ?[0m?[32m?[1m"John"?[0m?[32m apellido ?[0m?[32m?[1m"Doe"?[0m?[32m y código postal ?[0m?[32m?[1m"12345"?[0m ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.completarCheckout(java.lang.String,java.lang.String,java.lang.String)?[0m
+  ?[32mEntonces ?[0m?[32mla compra debe completarse exitosamente?[0m                                           ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.verificarCompraExitosa()?[0m
+
+@CA2
+Escenario: CA2 - Validar precio y descripción de un artículo                            ?[90m# src/test/resources/features/compra_swaglabs.feature:19?[0m
+  ?[32mDado ?[0m?[32mque el usuario ?[0m?[32m?[1m"standard_user"?[0m?[32m inicia sesión en SwagLabs?[0m                         ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.elUsuarioIniciaSecion(java.lang.String)?[0m
+  ?[32mCuando ?[0m?[32mel precio de ?[0m?[32m?[1m"Sauce Labs Backpack"?[0m?[32m debe ser ?[0m?[32m?[1m"$29.99"?[0m                           ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.verificarPrecioArticulo(java.lang.String,java.lang.String)?[0m
+  ?[32mEntonces ?[0m?[32mla descripción de ?[0m?[32m?[1m"Sauce Labs Backpack"?[0m?[32m debe contener ?[0m?[32m?[1m"carry.allTheThings()"?[0m ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.verificarDescripcionArticulo(java.lang.String,java.lang.String)?[0m
+
+@CA3
+Escenario: CA3 - Seleccionar múltiples artículos y completar una compra                        ?[90m# src/test/resources/features/compra_swaglabs.feature:24?[0m
+  ?[32mDado ?[0m?[32mque el usuario ?[0m?[32m?[1m"standard_user"?[0m?[32m inicia sesión en SwagLabs?[0m                                ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.elUsuarioIniciaSecion(java.lang.String)?[0m
+  ?[32mCuando ?[0m?[32mel usuario agrega los siguientes artículos al carrito:?[0m                                ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.agregarMultiplesArticulosAlCarrito(io.cucumber.datatable.DataTable)?[0m
+    | Sauce Labs Backpack     |
+    | Sauce Labs Bike Light   |
+    | Sauce Labs Bolt T-Shirt |
+  ?[32mY ?[0m?[32mel usuario navega al carrito de compras?[0m                                                    ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.navegarAlCarrito()?[0m
+  ?[32mY ?[0m?[32mel usuario completa el checkout con nombre ?[0m?[32m?[1m"Jane"?[0m?[32m apellido ?[0m?[32m?[1m"Smith"?[0m?[32m y código postal ?[0m?[32m?[1m"54321"?[0m ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.completarCheckout(java.lang.String,java.lang.String,java.lang.String)?[0m
+  ?[32mEntonces ?[0m?[32mla compra debe completarse exitosamente?[0m                                             ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.verificarCompraExitosa()?[0m
+]]></system-out>
+  <system-err><![CDATA[mar. 11, 2026 11:29:04 P. M. org.openqa.selenium.remote.service.DriverService$Builder getLogOutput
+INFO: Driver logs no longer sent to console by default; https://www.selenium.dev/documentation/webdriver/drivers/service/#setting-log-output
+mar. 11, 2026 11:29:05 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 145
+mar. 11, 2026 11:29:05 P. M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for . You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.10.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+mar. 11, 2026 11:29:09 P. M. org.openqa.selenium.remote.http.WebSocket$Listener onError
+WARNING: Connection reset
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:394)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:426)
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:256)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:357)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+mar. 11, 2026 11:29:10 P. M. org.openqa.selenium.remote.service.DriverService$Builder getLogOutput
+INFO: Driver logs no longer sent to console by default; https://www.selenium.dev/documentation/webdriver/drivers/service/#setting-log-output
+mar. 11, 2026 11:29:10 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 145
+mar. 11, 2026 11:29:10 P. M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for . You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.10.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+mar. 11, 2026 11:29:13 P. M. org.openqa.selenium.remote.service.DriverService$Builder getLogOutput
+INFO: Driver logs no longer sent to console by default; https://www.selenium.dev/documentation/webdriver/drivers/service/#setting-log-output
+mar. 11, 2026 11:29:14 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 145
+mar. 11, 2026 11:29:14 P. M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for . You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.10.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+</testsuite>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - Class Compra en SwagLabs</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>Class Compra en SwagLabs</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/default-package.html">default-package</a> &gt; Compra en SwagLabs</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">3</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">14.703s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a href="#">Tests</a>
+</li>
+<li>
+<a href="#">Standard output</a>
+</li>
+<li>
+<a href="#">Standard error</a>
+</li>
+</ul>
+<div class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">CA1 - Seleccionar un artículo y completar una compra</td>
+<td class="success">6.234s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">CA2 - Validar precio y descripción de un artículo</td>
+<td class="success">3.646s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">CA3 - Seleccionar múltiples artículos y completar una compra</td>
+<td class="success">4.823s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>
+@CA1
+Escenario: CA1 - Seleccionar un artículo y completar una compra                              ?[90m# src/test/resources/features/compra_swaglabs.feature:12?[0m
+  ?[32mDado ?[0m?[32mque el usuario ?[0m?[32m?[1m&quot;standard_user&quot;?[0m?[32m inicia sesión en SwagLabs?[0m                              ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.elUsuarioIniciaSecion(java.lang.String)?[0m
+  ?[32mCuando ?[0m?[32mel usuario agrega ?[0m?[32m?[1m&quot;Sauce Labs Backpack&quot;?[0m?[32m al carrito?[0m                                  ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.agregarArticuloAlCarrito(java.lang.String)?[0m
+  ?[32mY ?[0m?[32mel usuario navega al carrito de compras?[0m                                                  ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.navegarAlCarrito()?[0m
+  ?[32mY ?[0m?[32mel usuario completa el checkout con nombre ?[0m?[32m?[1m&quot;John&quot;?[0m?[32m apellido ?[0m?[32m?[1m&quot;Doe&quot;?[0m?[32m y código postal ?[0m?[32m?[1m&quot;12345&quot;?[0m ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.completarCheckout(java.lang.String,java.lang.String,java.lang.String)?[0m
+  ?[32mEntonces ?[0m?[32mla compra debe completarse exitosamente?[0m                                           ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.verificarCompraExitosa()?[0m
+
+@CA2
+Escenario: CA2 - Validar precio y descripción de un artículo                            ?[90m# src/test/resources/features/compra_swaglabs.feature:19?[0m
+  ?[32mDado ?[0m?[32mque el usuario ?[0m?[32m?[1m&quot;standard_user&quot;?[0m?[32m inicia sesión en SwagLabs?[0m                         ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.elUsuarioIniciaSecion(java.lang.String)?[0m
+  ?[32mCuando ?[0m?[32mel precio de ?[0m?[32m?[1m&quot;Sauce Labs Backpack&quot;?[0m?[32m debe ser ?[0m?[32m?[1m&quot;$29.99&quot;?[0m                           ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.verificarPrecioArticulo(java.lang.String,java.lang.String)?[0m
+  ?[32mEntonces ?[0m?[32mla descripción de ?[0m?[32m?[1m&quot;Sauce Labs Backpack&quot;?[0m?[32m debe contener ?[0m?[32m?[1m&quot;carry.allTheThings()&quot;?[0m ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.verificarDescripcionArticulo(java.lang.String,java.lang.String)?[0m
+
+@CA3
+Escenario: CA3 - Seleccionar múltiples artículos y completar una compra                        ?[90m# src/test/resources/features/compra_swaglabs.feature:24?[0m
+  ?[32mDado ?[0m?[32mque el usuario ?[0m?[32m?[1m&quot;standard_user&quot;?[0m?[32m inicia sesión en SwagLabs?[0m                                ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.elUsuarioIniciaSecion(java.lang.String)?[0m
+  ?[32mCuando ?[0m?[32mel usuario agrega los siguientes artículos al carrito:?[0m                                ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.agregarMultiplesArticulosAlCarrito(io.cucumber.datatable.DataTable)?[0m
+    | Sauce Labs Backpack     |
+    | Sauce Labs Bike Light   |
+    | Sauce Labs Bolt T-Shirt |
+  ?[32mY ?[0m?[32mel usuario navega al carrito de compras?[0m                                                    ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.navegarAlCarrito()?[0m
+  ?[32mY ?[0m?[32mel usuario completa el checkout con nombre ?[0m?[32m?[1m&quot;Jane&quot;?[0m?[32m apellido ?[0m?[32m?[1m&quot;Smith&quot;?[0m?[32m y código postal ?[0m?[32m?[1m&quot;54321&quot;?[0m ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.completarCheckout(java.lang.String,java.lang.String,java.lang.String)?[0m
+  ?[32mEntonces ?[0m?[32mla compra debe completarse exitosamente?[0m                                             ?[90m# com.prueba.certification.swaglabs.stepdefinitions.ShoppingStepDefinitions.verificarCompraExitosa()?[0m
+</pre>
+</span>
+</div>
+<div class="tab">
+<h2>Standard error</h2>
+<span class="code">
+<pre>mar. 11, 2026 11:29:04 P. M. org.openqa.selenium.remote.service.DriverService$Builder getLogOutput
+INFO: Driver logs no longer sent to console by default; https://www.selenium.dev/documentation/webdriver/drivers/service/#setting-log-output
+mar. 11, 2026 11:29:05 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 145
+mar. 11, 2026 11:29:05 P. M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for . You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.10.0` where the version (&quot;v86&quot;) matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+mar. 11, 2026 11:29:09 P. M. org.openqa.selenium.remote.http.WebSocket$Listener onError
+WARNING: Connection reset
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:394)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:426)
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:256)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:357)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+mar. 11, 2026 11:29:10 P. M. org.openqa.selenium.remote.service.DriverService$Builder getLogOutput
+INFO: Driver logs no longer sent to console by default; https://www.selenium.dev/documentation/webdriver/drivers/service/#setting-log-output
+mar. 11, 2026 11:29:10 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 145
+mar. 11, 2026 11:29:10 P. M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for . You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.10.0` where the version (&quot;v86&quot;) matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+mar. 11, 2026 11:29:13 P. M. org.openqa.selenium.remote.service.DriverService$Builder getLogOutput
+INFO: Driver logs no longer sent to console by default; https://www.selenium.dev/documentation/webdriver/drivers/service/#setting-log-output
+mar. 11, 2026 11:29:14 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 145
+mar. 11, 2026 11:29:14 P. M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for . You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.10.0` where the version (&quot;v86&quot;) matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="https://www.gradle.org">Gradle 8.14</a> at 11/03/2026, 11:29:19 p. m.</p>
+</div>
+</div>
+</body>
+</html>

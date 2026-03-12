@@ -1,0 +1,48 @@
+plugins {
+    id 'java'
+    id 'net.serenity-bdd.serenity-gradle-plugin' version '3.9.8'
+}
+
+group = 'com.prueba.certification'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+ext {
+    serenity_version = '3.9.8'
+}
+
+dependencies {
+    implementation "net.serenity-bdd:serenity-core:${serenity_version}"
+    implementation "net.serenity-bdd:serenity-cucumber:${serenity_version}"
+    implementation "net.serenity-bdd:serenity-screenplay:${serenity_version}"
+    implementation "net.serenity-bdd:serenity-screenplay-webdriver:${serenity_version}"
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.assertj:assertj-core:3.24.2'
+}
+
+// Forzar WebDriverManager >= 5.6.3 para soportar Chrome 115+ (Chrome for Testing endpoint)
+configurations.all {
+    resolutionStrategy {
+        force 'io.github.bonigarcia:webdrivermanager:5.6.3'
+    }
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+test {
+    useJUnit()
+    systemProperties System.properties
+    testLogging {
+        events 'passed', 'failed', 'skipped'
+        showStandardStreams = true
+    }
+}
+
+// Genera el reporte Serenity automáticamente luego de los tests
+test.finalizedBy(aggregate)
